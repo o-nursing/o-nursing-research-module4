@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>O.Nursing — Research Module 4: Ethical Principles in Clinical Research — Question Bank</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1B3A5C; --navy-d:#122A44; --sky:#5B8DB8; --sky-l:#EAF2F8; --sky-m:#E3EDF5;
+  --cream:#F2F7FB; --ink:#22303C; --mut:#5a6b7c;
+  --green:#2e7d4f; --green-bg:#e6f4ec; --red:#b3261e; --red-bg:#fdecea; --gold:#C9A227;
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+body{font-family:'Tajawal',sans-serif; background:var(--cream); color:var(--ink); min-height:100vh;}
+.wrap{max-width:760px; margin:0 auto; padding:0 18px 40px; width:100%;}
+header{padding:20px 0 8px; text-align:center;}
+.brand{font-family:'Great Vibes',cursive; font-size:34px; color:var(--navy); line-height:1;}
+.brand .dot{color:var(--sky);}
+.brand .star{color:var(--sky); font-size:20px; vertical-align:middle;}
+.sub{font-size:13px; color:var(--mut); margin-top:4px;}
+.rule{height:2px; background:linear-gradient(90deg,transparent,var(--sky),transparent); margin:12px auto 0; max-width:420px;}
+.card{background:#fff; border:1px solid #cfdde9; border-radius:16px; padding:20px; margin-top:16px; box-shadow:0 2px 10px rgba(27,58,92,.06);}
+h1{font-size:21px; color:var(--navy); line-height:1.5;}
+h1 .en{font-size:15px; color:var(--mut); display:block; font-weight:500;}
+h2{font-size:18px; color:var(--navy); line-height:1.5;}
+.meta{display:flex; gap:8px; flex-wrap:wrap; margin-top:12px;}
+.pill{background:var(--sky-l); color:var(--navy-d); border:1px solid var(--sky); border-radius:20px; padding:4px 12px; font-size:13px; font-weight:700;}
+.pill.soft{background:var(--cream); border-color:#cfdde9;}
+.levels{display:flex; gap:8px; flex-wrap:wrap; margin-top:14px;}
+.lvl{border:1.5px solid var(--sky); background:#fff; color:var(--navy); border-radius:20px; padding:7px 16px; font-size:14px; font-weight:700; cursor:pointer; font-family:inherit;}
+.lvl.on{background:var(--navy); color:#fff; border-color:var(--navy);}
+.btn{display:block; width:100%; background:var(--navy); color:#fff; border:none; border-radius:12px; padding:14px; font-size:17px; font-weight:800; cursor:pointer; font-family:inherit; margin-top:16px;}
+.btn:hover{background:var(--navy-d);}
+.btn.ghost{background:#fff; color:var(--navy); border:1.5px solid var(--navy); margin-top:10px;}
+.btn:disabled{opacity:.5; cursor:default;}
+.small{font-size:13px; color:var(--mut); text-align:center; margin-top:10px; line-height:1.7;}
+.reg{margin-top:14px;}
+.reg label{display:block; font-size:14px; font-weight:700; color:var(--navy); margin:10px 0 4px;}
+.reg input[type=text]{width:100%; border:1.5px solid #cfdde9; border-radius:12px; padding:12px 14px; font-family:inherit; font-size:15px;}
+.reg input[type=text]:focus{outline:2px solid var(--sky);}
+.reg .err{color:var(--red); font-size:13.5px; font-weight:700; margin-top:8px; min-height:18px;}
+.mode-row{display:flex; gap:8px; margin-top:6px;}
+.mode-btn{flex:1; border:1.5px solid var(--sky); background:#fff; color:var(--navy); border-radius:12px; padding:10px; font-size:15px; font-weight:700; cursor:pointer; font-family:inherit;}
+.mode-btn.on{background:var(--navy); color:#fff; border-color:var(--navy);}
+.dur-row{display:flex; align-items:center; gap:12px; margin-top:8px;}
+.dur-row input[type=range]{flex:1; accent-color:var(--navy);}
+.dur-val{font-weight:800; color:var(--navy); white-space:nowrap; min-width:64px; text-align:center;}
+.dur-custom{width:90px; border:1.5px solid #cfdde9; border-radius:10px; padding:8px; font-family:inherit; font-size:14px;}
+.prog{height:8px; background:#e8eef4; border-radius:8px; overflow:hidden; margin-top:16px;}
+.prog i{display:block; height:100%; background:linear-gradient(90deg,var(--sky),var(--navy)); width:0%; transition:width .3s;}
+.qtop{display:flex; justify-content:space-between; align-items:center; margin-top:14px; font-size:13px; color:var(--mut); font-weight:700; gap:8px; flex-wrap:wrap;}
+.badge{font-size:12px; font-weight:800; border-radius:12px; padding:3px 10px;}
+.badge.easy{background:#e6f4ec; color:var(--green);}
+.badge.med{background:#fdf3d7; color:#8a6d00;}
+.badge.hard{background:#fdecea; color:var(--red);}
+.timer{font-size:14px; font-weight:800; color:var(--navy);}
+.timer.low{color:var(--red);}
+.q{font-size:18px; font-weight:700; line-height:1.8; margin-top:12px; direction:ltr; text-align:left;}
+.opts{margin-top:14px; display:flex; flex-direction:column; gap:10px;}
+.opt{border:1.5px solid #cfdde9; background:#fff; border-radius:12px; padding:12px 14px; font-size:16px; cursor:pointer; text-align:left; direction:ltr; font-family:inherit; line-height:1.5;}
+.opt:hover{border-color:var(--sky);}
+.opt.correct{border-color:var(--green); background:var(--green-bg);}
+.opt.wrong{border-color:var(--red); background:var(--red-bg);}
+.opt:disabled{cursor:default;}
+.tf{display:flex; gap:10px; margin-top:14px;}
+.tf .opt{flex:1; text-align:center; font-weight:800; font-size:17px;}
+.hintbtn{background:var(--sky-l); color:var(--navy-d); border:1px solid var(--sky); border-radius:10px; padding:8px 14px; font-size:14px; font-weight:700; cursor:pointer; font-family:inherit; margin-top:14px;}
+.hint{display:none; background:#fffbe6; border:1px dashed var(--gold); border-radius:10px; padding:10px 14px; margin-top:10px; font-size:14px; line-height:1.8;}
+.hint.show{display:block;}
+.explain{display:none; border-radius:10px; padding:12px 14px; margin-top:12px; font-size:14.5px; line-height:1.9;}
+.explain.show{display:block;}
+.explain.ok{background:var(--green-bg); border:1px solid var(--green);}
+.explain.no{background:var(--red-bg); border:1px solid var(--red);}
+.explain b{color:var(--navy);}
+.score-ring{width:150px; height:150px; margin:10px auto; position:relative;}
+.score-ring svg{transform:rotate(-90deg);}
+.score-ring .pct{position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-size:34px; font-weight:800; color:var(--navy);}
+.res-line{text-align:center; font-size:16px; line-height:2;}
+.res-line b{color:var(--navy);}
+table.res{width:100%; border-collapse:collapse; margin-top:12px; font-size:14px;}
+table.res td, table.res th{border:1px solid #cfdde9; padding:8px; text-align:center;}
+table.res th{background:var(--navy); color:#fff;}
+.hidden{display:none !important;}
+footer{text-align:center; font-size:12px; color:var(--mut); margin-top:26px; line-height:1.8;}
+/* flashcards + special cards */
+.flash{border:1.5px solid #cfdde9; border-radius:12px; padding:14px; margin-top:12px; background:#fff;}
+.flash .fq{font-size:16px; font-weight:700; line-height:1.7;}
+.flash .frev{display:none; margin-top:10px; background:var(--sky-l); border:1px solid var(--sky); border-radius:10px; padding:10px 14px; font-size:14.5px; line-height:1.8;}
+.flash .frev.show{display:block;}
+.flash .fbtn{background:var(--sky-l); color:var(--navy-d); border:1px solid var(--sky); border-radius:10px; padding:8px 14px; font-size:14px; font-weight:700; cursor:pointer; font-family:inherit; margin-top:10px;}
+.us-tag{display:inline-block; background:var(--navy); color:#fff; font-size:12px; font-weight:800; border-radius:10px; padding:2px 9px; margin-bottom:6px;}
+.note{font-size:13px; color:var(--mut); line-height:1.8; margin-top:10px;}
+/* O.Nursing — QR-only: no copying, no printing */
+body{ -webkit-user-select:none; -moz-user-select:none; -ms-user-select:none; user-select:none; }
+input, textarea{ -webkit-user-select:text; -moz-user-select:text; -ms-user-select:text; user-select:text; }
+#print-note{ display:none; }
+@media print{ body *{ display:none !important; } #print-note{ display:block !important; text-align:center; font-size:16px; font-weight:700; color:#1b3a5c; margin-top:40%; } }
+
+/* ---- HOME: two-column layout with sticky registration side panel (2026-12-02) ---- */
+#home.home-layout{display:flex; gap:18px; align-items:flex-start;}
+#home .home-main{flex:1; min-width:0;}
+#tq-side{flex:0 0 264px; position:sticky; top:16px; background:var(--sky-l); border:1.5px solid var(--sky); border-radius:12px; padding:16px;}
+#tq-side .reg{margin-top:0;}
+#tq-side #btn-start{width:100%;}
+#tq-side.hidden{display:none;}
+@media (max-width:860px){
+  #home.home-layout{flex-direction:column;}
+  #tq-side{position:static; flex:none; width:100%; order:-1; padding:12px 14px;}
+}
+
+/* ---- GOOGLE FORMS ROUNDS (2026-12-02) ---- */
+.rounds{display:flex; flex-direction:column; gap:12px; margin-top:12px;}
+.round{display:block; border:1.5px solid var(--sky); border-radius:12px; padding:14px; background:var(--sky-l); text-decoration:none; color:var(--ink);}
+.round:hover{border-color:var(--navy);}
+.round-tag{display:inline-block; background:var(--navy); color:#fff; font-size:12px; font-weight:800; border-radius:10px; padding:2px 9px; margin-bottom:6px;}
+.round-title{display:block; font-size:16px; font-weight:700; line-height:1.6; color:var(--navy);}
+.round-meta{display:block; font-size:13px; color:var(--mut); margin-top:4px;}
+.am-opts{margin:10px 0 0 22px; font-weight:500; line-height:1.7;}
+.am-opts li{margin-top:4px;}
+#rounds-filter{margin-top:12px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="star">✦</span> O<span class="dot">.</span>Nursing <span class="star">✦</span></div>
+    <div class="sub">Research — Module 4: Ethical Principles in Clinical Research • Special Notes question bank</div>
+    <div class="rule"></div>
+  </header>
+
+  <!-- HOME -->
+  <div id="home" class="card home-layout">
+    <div class="home-main">
+    <h1>Module 4: Ethical Principles in Clinical Research<span class="en">Research — What is Ethics, Bioethics?, Clinical Research, Ethics Principles, the 7 requirements, Informed consent, Vulnerable subjects, Respect for enrolled subjects</span></h1>
+    <div class="meta">
+      <span class="pill">19 questions</span>
+      <span class="pill">40 Google Forms Rounds</span>
+      <span class="pill soft">Multiple choice + True / False</span>
+      <span class="pill soft">Graded: easy → medium → hard</span>
+    </div>
+    <p style="margin-top:12px; font-size:14.5px; line-height:1.9;">Scored questions from the notes above: ethics and bioethics, patient-oriented research, the three ethics principles, the 7 requirements that make research ethical, informed consent, and children in research — with a <b>hint</b> for each question and an explanation after answering.</p>
+    <div class="levels" id="levels">
+      <button class="lvl on" data-lvl="all">All (19)</button>
+      <button class="lvl" data-lvl="easy">Easy (7)</button>
+      <button class="lvl" data-lvl="med">Medium (7)</button>
+      <button class="lvl" data-lvl="hard">Hard (5)</button>
+    </div>
+    <button class="btn ghost hidden" id="btn-resume">Continue where you stopped</button>
+    <div class="small" id="home-stats"></div>
+    <p class="note">Server timer &amp; response Sheet: not connected yet — your attempt is saved on this device only until the Module 4 Sheet is created.</p>
+    </div>
+    <aside id="tq-side">
+    <div class="reg">
+      <label for="reg-name">Name (required)</label>
+      <input type="text" id="reg-name" placeholder="Your full name" autocomplete="name">
+      <label for="reg-num">Course number (required)</label>
+      <input type="text" id="reg-num" placeholder="Your course number" inputmode="numeric">
+      <label>Mode</label>
+      <div class="mode-row">
+        <button type="button" class="mode-btn on" id="mode-timed" data-mode="timed">Timed</button>
+        <button type="button" class="mode-btn" id="mode-untimed" data-mode="untimed">Untimed</button>
+      </div>
+      <div id="dur-block">
+        <label for="dur-slider">Duration</label>
+        <div class="dur-row">
+          <input type="range" id="dur-slider" min="30" max="180" step="30" value="30">
+          <span class="dur-val" id="dur-val">30 min</span>
+        </div>
+        <label for="dur-custom">Or custom minutes</label>
+        <input type="number" class="dur-custom" id="dur-custom" min="5" max="300" placeholder="e.g. 45">
+      </div>
+      <div class="err" id="reg-err"></div>
+    </div>
+    <button class="btn" id="btn-start">Start the questions →</button>
+    </aside>
+  </div>
+
+  <!-- QUIZ -->
+  <div id="quiz" class="card hidden">
+    <div class="prog"><i id="prog-fill"></i></div>
+    <div class="qtop"><span id="q-count"></span><span id="q-badge"></span><span id="q-score"></span><span class="timer" id="q-timer"></span></div>
+    <div class="q" id="q-stem"></div>
+    <div id="q-body"></div>
+    <button class="hintbtn" id="btn-hint">💡 Hint</button>
+    <div class="hint" id="q-hint"></div>
+    <div class="explain" id="q-explain"></div>
+    <button class="btn hidden" id="btn-next">Next question →</button>
+    <button class="btn hidden" id="btn-finish">Show result</button>
+  </div>
+
+  <!-- RESULTS -->
+  <div id="results" class="card hidden" style="text-align:center;">
+    <h1>Result</h1>
+    <div class="score-ring">
+      <svg width="150" height="150" viewBox="0 0 150 150">
+        <circle cx="75" cy="75" r="65" fill="none" stroke="#e8eef4" stroke-width="10"/>
+        <circle id="ring-fg" cx="75" cy="75" r="65" fill="none" stroke="#1B3A5C" stroke-width="10" stroke-linecap="round" stroke-dasharray="408" stroke-dashoffset="408"/>
+      </svg>
+      <div class="pct" id="res-pct">0%</div>
+    </div>
+    <div class="res-line" id="res-line"></div>
+    <div class="small" id="res-meta"></div>
+    <table class="res" id="res-table"></table>
+    <button class="btn" id="btn-retry">Retry the questions</button>
+    <button class="btn ghost" id="btn-home">Back to Module 4</button>
+  </div>
+
+  <!-- ESSAY FLASHCARDS (question only — no model answers) -->
+  <div class="card" id="essay-sec">
+    <h2>Written questions — flashcards</h2>
+    <p class="note">Answer each question to yourself, then reveal where to check it in the notes. No model answers are printed here — check your answer against the notes above.</p>
+    <div class="flash"><div class="fq">Q20 — Enumerate the 7 requirements that make clinical research ethical.</div><button class="fbtn">Where to check</button><div class="frev">Notes §4 — the 7 requirements list; Notes §5 — the detail of each requirement.</div></div>
+    <div class="flash"><div class="fq">Q21 — Enumerate the 8 Essential Elements of Informed Consent Form, as shown in Figure 5 (book p. 19).</div><button class="fbtn">Where to check</button><div class="frev">Notes §5 + Figure 5 — the 8 elements are given ONLY in Figure 5 (book p. 19), listed in the table below it.</div></div>
+    <div class="flash"><div class="fq">Q22 — Give examples (8) of Vulnerable (or Potentially Vulnerable) Research Subjects.</div><button class="fbtn">Where to check</button><div class="frev">Notes §6 — Vulnerable (or Potentially Vulnerable) Research Subjects, the 8 examples.</div></div>
+    <div class="flash"><div class="fq">Q23 — What is informed consent, who can consent, and what is required for consent of children in research?</div><button class="fbtn">Where to check</button><div class="frev">Notes §5 (requirement 6 — Informed consent) and Notes §6 (Who can consent? and Consent and Children in Research).</div></div>
+    <div class="flash"><div class="fq">Q24 — Describe the four studies in the book's Exercise “Are these studies ethical?” (High-Altitude, Freezing, Poison, and the corneal-transplant device) — the book gives no verdicts; describe each study as written.</div><button class="fbtn">Where to check</button><div class="frev">Notes §8 — the Exercise: the 4 cases as written in the book. The book gives NO answers, so describe each study — do not add a verdict.</div></div>
+    <div class="flash"><div class="fq">Q25 — Enumerate the items under Fair subject selection and the items under Respect for enrolled subjects.</div><button class="fbtn">Where to check</button><div class="frev">Notes §5 (requirement 3 — Fair subject selection) and Notes §7 (requirement 7 — Respect for enrolled subjects).</div></div>
+  </div>
+
+  <!-- SPECIAL O.NURSING QUESTIONS -->
+  <div class="card" id="special-sec">
+    <h2>Special O.Nursing Questions</h2>
+    <p class="note">Extra questions on the same notes — tap to reveal the answer.</p>
+    <div class="flash"><span class="us-tag">US-1</span><div class="fq">Fair subject selection includes which three items?</div><button class="fbtn">Show answer</button><div class="frev"><b>No exclusion without justification; Informed consent; Respect for enrolled subjects.</b> (Notes §5, requirement 3.)</div></div>
+    <div class="flash"><span class="us-tag">US-2</span><div class="fq">Favorable risk-benefit evaluation asks which two questions?</div><button class="fbtn">Show answer</button><div class="frev"><b>Are risks to subjects necessary and minimized? Are risks justified by benefit to individual subjects and/or the importance of the knowledge to society?</b> (Notes §5, requirement 4.)</div></div>
+    <div class="flash"><span class="us-tag">US-3</span><div class="fq">Independent review allows evaluation of the research by whom?</div><button class="fbtn">Show answer</button><div class="frev"><b>Individuals with varied expertise and no personal or business interest in the research.</b> (Notes §5, requirement 5.)</div></div>
+    <div class="flash"><span class="us-tag">US-4</span><div class="fq">Informed consent ensures that individuals have the opportunity to decide what?</div><button class="fbtn">Show answer</button><div class="frev"><b>Whether they want to participate in research or continue participation and whether it is compatible with their goals, values and interests.</b> (Notes §5, requirement 6.)</div></div>
+    <div class="flash"><span class="us-tag">US-5</span><div class="fq">Who can consent?</div><button class="fbtn">Show answer</button><div class="frev"><b>A competent adult, or the patient’s legally authorized representative.</b> (Notes §6.)</div></div>
+    <div class="flash"><span class="us-tag">US-6</span><div class="fq">For a child to participate in research, what is generally required?</div><button class="fbtn">Show answer</button><div class="frev"><b>Permission of both parents, and his or her legal guardian.</b> (Notes §6.)</div></div>
+    <div class="flash"><span class="us-tag">US-7</span><div class="fq">Which of the following is NOT one of the 8 Essential Elements of Informed Consent Form: Purpose, Risks, Benefits, Alternatives, Confidentiality, Compensation, Contact, Voluntary participation, Recognizing right to withdraw?</div><button class="fbtn">Show answer</button><div class="frev"><b>Recognizing right to withdraw</b> — it belongs to Respect for enrolled subjects (Notes §7), not to the 8 elements in Figure 5 (Notes §5).</div></div>
+    <div class="flash"><span class="us-tag">US-8</span><div class="fq">The corneal-transplant device case in the book's Exercise: in which year, by which surgeon, and on how many people was the unapproved research performed?</div><button class="fbtn">Show answer</button><div class="frev"><b>In 1994, eye surgeon James Rowsey — unapproved research on more than 60 people, including children.</b> (Notes §8 — the case as written; the book gives no verdict.)</div></div>
+  </div>
+
+  <!-- GOOGLE FORMS ROUNDS — FLASHCARDS (Phase 10, 2026-12-02) -->
+  <div class="card" id="rounds-flash-sec">
+    <h2>Google Forms Rounds — flashcards</h2>
+    <p class="note">The earlier chapter Form’s 40 questions as flashcards — tap to reveal the correct answer and the Form’s own explanation. The Form itself is still linked below in “Google Forms Rounds”.</p>
+    <div class="levels" id="rounds-filter">
+      <button class="lvl on" data-group="all">All (40)</button>
+      <button class="lvl" data-group="0">بحث 4 - Ethical Principles in Clinical Research (40)</button>
+    </div>
+    <p class="note" id="rounds-count">Showing 40 of 40 cards</p>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R1 — Ethics, according to the file, are:<ol class="am-opts" type="a"><li>Ways of understanding and examining the moral life, or right and wrong human conduct</li><li>Only ways of understanding right conduct, with no wrong</li><li>Only rules for hospitals</li><li>Only ways of examining medication</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Ways of understanding and examining the moral life, or right and wrong human conduct</b><p>Explanation from the book: The file defines ethics as ways of understanding and examining moral life, or right and wrong human conduct.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R2 — Bioethics, according to the file, is:<ol class="am-opts" type="a"><li>A way of understanding and examining the moral aspects of biomedical research and practice</li><li>A way of understanding only biomedical practice, with no research</li><li>A way of understanding only research, with no practice</li><li>Only a way of examining medication</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: A way of understanding and examining the moral aspects of biomedical research and practice</b><p>Explanation from the book: The file defines bioethics as way of understanding and examining moral aspects of biomedical research and practice.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R3 — Patient-oriented research, according to the file, is research conducted:<ol class="am-opts" type="a"><li>With human subjects (or on material of human origin such as tissues, specimens and cognitive phenomena) for which an investigator (or colleague) directly interacts with human subjects</li><li>Only with animals</li><li>Only in vitro with no human interaction</li><li>Only with tissues that cannot be linked to a living individual</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: With human subjects (or on material of human origin such as tissues, specimens and cognitive phenomena) for which an investigator (or colleague) directly interacts with human subjects</b><p>Explanation from the book: The file defines patient-oriented research as research with human subjects or material of human origin where investigator directly interacts with human subjects.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R4 — Excluded from the definition of patient-oriented research, according to the file, are:<ol class="am-opts" type="a"><li>In vitro studies that utilize human tissues that cannot be linked to a living individual</li><li>Studies with human subjects</li><li>Studies on tissues of human origin with direct interaction</li><li>Clinical trials</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: In vitro studies that utilize human tissues that cannot be linked to a living individual</b><p>Explanation from the book: The file excludes in vitro studies utilizing human tissues that cannot be linked to a living individual.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R5 — Patient-oriented research includes, according to the file:<ol class="am-opts" type="a"><li>Mechanisms of human disease, therapeutic interventions, clinical trials, and development of new technologies</li><li>Only mechanisms of disease</li><li>Only clinical trials</li><li>Only new technologies</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Mechanisms of human disease, therapeutic interventions, clinical trials, and development of new technologies</b><p>Explanation from the book: The file lists patient-oriented research includes: mechanisms of human disease, therapeutic interventions, clinical trials, development of new technologies.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R6 — Respect for persons, as an ethics principle, according to the file, requires that subjects participating in research should be:<ol class="am-opts" type="a"><li>Fully aware of the nature of such research and assured that such participation is voluntary, with no pressure or threats</li><li>Unaware of the nature of research</li><li>Forced to participate with pressure</li><li>Threatened to participate</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Fully aware of the nature of such research and assured that such participation is voluntary, with no pressure or threats</b><p>Explanation from the book: The file states respect for persons: subjects fully aware of nature of research, participation voluntary, no pressure or threats.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R7 — Beneficence, according to the file, requires researchers to:<ol class="am-opts" type="a"><li>Maximize the potential benefits to the subjects and minimize the potential risks</li><li>Maximize risks and minimize benefits</li><li>Only maximize benefits, with no risk minimization</li><li>Only minimize risks, with no benefit maximization</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Maximize the potential benefits to the subjects and minimize the potential risks</b><p>Explanation from the book: The file states beneficence: maximize potential benefits to subjects, minimize potential risks.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R8 — Justice, as an ethics principle, according to the file, requires:<ol class="am-opts" type="a"><li>Fair selection of subjects and a fair and equitable distribution of risks and benefits of research</li><li>Unfair selection of subjects</li><li>Unequal distribution of risks and benefits</li><li>Only fair selection, with no distribution</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Fair selection of subjects and a fair and equitable distribution of risks and benefits of research</b><p>Explanation from the book: The file states justice: fair selection of subjects, fair and equitable distribution of risks and benefits.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R9 — Ethical requirements in clinical research aim to, according to the file:<ol class="am-opts" type="a"><li>Ensure that the rights and welfare of subjects are respected while they contribute to the generation of knowledge</li><li>Ignore rights and welfare of subjects</li><li>Only respect rights, with no welfare</li><li>Only generate knowledge, with no respect</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Ensure that the rights and welfare of subjects are respected while they contribute to the generation of knowledge</b><p>Explanation from the book: The file states ethical requirements aim to ensure rights and welfare of subjects respected while contributing to generation of knowledge.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R10 — What makes research ethical, according to the file, is:<ol class="am-opts" type="a"><li>Fulfilling all 7 requirements, which is necessary and sufficient; these requirements are universal, although they must be adapted to health, economic, cultural, and technological conditions in which clinical research is conducted</li><li>Fulfilling only one requirement</li><li>Fulfilling requirements without adaptation to conditions</li><li>Only adapting to conditions, with no requirements</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Fulfilling all 7 requirements, which is necessary and sufficient; these requirements are universal, although they must be adapted to health, economic, cultural, and technological conditions in which clinical research is conducted</b><p>Explanation from the book: The file states fulfilling all 7 requirements is necessary and sufficient, universal but adapted to health, economic, cultural, technological conditions.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R11 — The 7 requirements that make clinical research ethical, according to the file, are:<ol class="am-opts" type="a"><li>Valuable scientific question, valid scientific methodology, fair subject selection, favorable risk-benefit evaluation, independent review, informed consent, and respect for enrolled subjects</li><li>Only valuable question and valid methodology</li><li>Only informed consent and respect</li><li>Only independent review and fair selection</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Valuable scientific question, valid scientific methodology, fair subject selection, favorable risk-benefit evaluation, independent review, informed consent, and respect for enrolled subjects</b><p>Explanation from the book: The file lists 7 requirements: valuable scientific question, valid scientific methodology, fair subject selection, favorable risk-benefit evaluation, independent review, informed consent, respect for enrolled subjects.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R12 — A valuable scientific question, according to the file, is one that will generate:<ol class="am-opts" type="a"><li>New knowledge or understanding about human health or illness, i.e. a socially, clinically, or scientifically useful question</li><li>Old knowledge only</li><li>Only socially useful knowledge, with no clinical or scientific</li><li>Only clinically useful knowledge, with no social or scientific</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: New knowledge or understanding about human health or illness, i.e. a socially, clinically, or scientifically useful question</b><p>Explanation from the book: The file states valuable question generates new knowledge or understanding about human health or illness, socially, clinically, or scientifically useful.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R13 — Valid scientific methodology, according to the file, means research designed in a methodologically rigorous manner that will yield:<ol class="am-opts" type="a"><li>Valid, reliable, generalizable, and interpretable data, and that is feasible</li><li>Invalid, unreliable data only</li><li>Only valid data, with no reliability or generalizability</li><li>Only feasible data, with no validity</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Valid, reliable, generalizable, and interpretable data, and that is feasible</b><p>Explanation from the book: The file states valid methodology: methodologically rigorous design yielding valid, reliable, generalizable, interpretable data, feasible.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R14 — Fair subject selection, according to the file, includes:<ol class="am-opts" type="a"><li>No exclusion without justification</li><li>Exclusion without justification</li><li>Only exclusion, with no justification</li><li>Only justification, with no selection</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: No exclusion without justification</b><p>Explanation from the book: The file lists fair subject selection: no exclusion without justification.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R15 — Favorable risk-benefit ratio, according to the file, asks:<ol class="am-opts" type="a"><li>Are risks to subjects necessary and minimized, and are risks justified by benefit to individual subjects and/or importance of knowledge to society</li><li>Are risks unnecessary and maximized</li><li>Are risks justified only by benefit to researchers</li><li>Are risks never considered</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Are risks to subjects necessary and minimized, and are risks justified by benefit to individual subjects and/or importance of knowledge to society</b><p>Explanation from the book: The file states favorable risk-benefit: are risks necessary and minimized, justified by benefit to subjects and/or importance of knowledge to society.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R16 — Compensation for participation in research, according to the file, is:<ol class="am-opts" type="a"><li>Not considered to be a benefit, but rather compensation for research-related inconveniences</li><li>Considered a benefit</li><li>Considered a risk</li><li>Not considered compensation at all</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Not considered to be a benefit, but rather compensation for research-related inconveniences</b><p>Explanation from the book: The file states compensation for participation is not considered a benefit, but compensation for research-related inconveniences.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R17 — Independent review, according to the file, allows evaluation of research for adherence to established ethical guidelines by:<ol class="am-opts" type="a"><li>Individuals with varied expertise and no personal or business interest in the research</li><li>Individuals with personal interest in the research</li><li>Only individuals with one expertise</li><li>Only individuals with business interest</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Individuals with varied expertise and no personal or business interest in the research</b><p>Explanation from the book: The file states independent review by individuals with varied expertise and no personal or business interest.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R18 — For most clinical research, independent review is carried out, according to the file, by:<ol class="am-opts" type="a"><li>An Institutional Review Board (IRB) or research ethics committee (REC)</li><li>Only the researcher</li><li>Only the subjects</li><li>Only the sponsor</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: An Institutional Review Board (IRB) or research ethics committee (REC)</b><p>Explanation from the book: The file states for most clinical research, independent review is carried out by IRB or research ethics committee.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R19 — Informed consent, according to the file, means for all biomedical research involving human subjects, the investigator must:<ol class="am-opts" type="a"><li>Obtain the informed consent of the prospective subject or authorized representative</li><li>Never obtain consent</li><li>Only obtain consent from the researcher</li><li>Only obtain consent after the research</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Obtain the informed consent of the prospective subject or authorized representative</b><p>Explanation from the book: The file states investigator must obtain informed consent of prospective subject or authorized representative.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R20 — Informed consent ensures, according to the file, that individuals have the opportunity to decide:<ol class="am-opts" type="a"><li>Whether they want to participate in research or continue participation, and whether it is compatible with their goals, values and interests</li><li>Only whether to participate, with no continuation</li><li>Only whether it is compatible with goals, with no participation decision</li><li>Nothing about participation</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Whether they want to participate in research or continue participation, and whether it is compatible with their goals, values and interests</b><p>Explanation from the book: The file states informed consent ensures opportunity to decide whether to participate or continue, and whether compatible with goals, values, interests.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R21 — Who can consent, according to the file, is:<ol class="am-opts" type="a"><li>A competent adult, or the patient&#x27;s legally authorized representative</li><li>Only a competent adult</li><li>Only a legally authorized representative</li><li>Any person, competent or not</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: A competent adult, or the patient&#x27;s legally authorized representative</b><p>Explanation from the book: The file states who can consent: competent adult, or patient&#x27;s legally authorized representative.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R22 — Vulnerable subjects, according to the file, frequently are individuals who are:<ol class="am-opts" type="a"><li>Unable to consent (e.g. unable to understand the research in question)</li><li>Always able to consent</li><li>Only children</li><li>Only prisoners</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Unable to consent (e.g. unable to understand the research in question)</b><p>Explanation from the book: The file states vulnerable subjects frequently are individuals unable to consent, e.g. unable to understand research.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R23 — Vulnerable subjects mentioned in the file include:<ol class="am-opts" type="a"><li>Comatose people, critically ill people, mentally retarded people, people with dementias or some psychiatric diseases, children, educationally or economically deprived people, prisoners, and seriously or terminally ill people</li><li>Only comatose people</li><li>Only children</li><li>Only prisoners</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Comatose people, critically ill people, mentally retarded people, people with dementias or some psychiatric diseases, children, educationally or economically deprived people, prisoners, and seriously or terminally ill people</b><p>Explanation from the book: The file lists vulnerable subjects: comatose, critically ill, mentally retarded, dementias/psychiatric diseases, children, educationally/economically deprived, prisoners, seriously/terminally ill.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R24 — Consent and children in research, according to the file:<ol class="am-opts" type="a"><li>Children may be required to assent, but they cannot legally consent to participate in research</li><li>Children can legally consent</li><li>Children need neither assent nor consent</li><li>Children can consent but not assent</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Children may be required to assent, but they cannot legally consent to participate in research</b><p>Explanation from the book: The file states children may be required to assent, but cannot legally consent.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R25 — For a child to participate in research, according to the file, generally required is:<ol class="am-opts" type="a"><li>Permission of both parents, and his or her legal guardian</li><li>Permission of only one parent</li><li>No permission at all</li><li>Permission of the child only</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Permission of both parents, and his or her legal guardian</b><p>Explanation from the book: The file states generally, permission of both parents and legal guardian is required for child participation.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R26 — Respect for enrolled subjects, according to the file, requires continued respect for rights of participants throughout research, including:<ol class="am-opts" type="a"><li>Protecting confidentiality, recognizing right to withdraw, and informing participants of findings</li><li>Only protecting confidentiality</li><li>Only recognizing right to withdraw</li><li>Only informing participants of findings</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Protecting confidentiality, recognizing right to withdraw, and informing participants of findings</b><p>Explanation from the book: The file lists respect for enrolled subjects: protecting confidentiality, recognizing right to withdraw, informing participants of findings.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R27 — Ethical requirements are universal, according to the file, although they must be adapted to:<ol class="am-opts" type="a"><li>Health, economic, cultural, and technological conditions in which clinical research is conducted</li><li>Only health conditions</li><li>Only economic conditions</li><li>Only cultural conditions</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Health, economic, cultural, and technological conditions in which clinical research is conducted</b><p>Explanation from the book: The file states requirements universal, adapted to health, economic, cultural, technological conditions.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R28 — Valid scientific methodology, according to the file, includes design, methods, and:<ol class="am-opts" type="a"><li>Statistical power and methods, etc.</li><li>Only design</li><li>Only methods</li><li>Neither power nor methods</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Statistical power and methods, etc.</b><p>Explanation from the book: The file states valid methodology includes design, methods, statistical power and methods, etc.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R29 — Ethics are ways of understanding and examining the moral life, or right and wrong human conduct.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as defined in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R30 — Bioethics is a way of understanding and examining the moral aspects of biomedical research and practice.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as defined in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R31 — Respect for persons requires subjects to be fully aware of the nature of research and assured participation is voluntary, with no pressure or threats.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as stated in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R32 — Beneficence requires maximizing potential benefits and minimizing potential risks to subjects.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as stated in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R33 — Justice requires fair selection of subjects and fair and equitable distribution of risks and benefits.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as stated in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R34 — Fulfilling all 7 requirements is necessary and sufficient to make clinical research ethical.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as stated in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R35 — Compensation for participation in research is not considered a benefit, but compensation for research-related inconveniences.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as stated in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R36 — Independent review is carried out for most clinical research by an Institutional Review Board or research ethics committee.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as stated in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R37 — Who can consent is a competent adult, or the patient&#x27;s legally authorized representative.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as stated in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R38 — Children may be required to assent, but they cannot legally consent to participate in research.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as stated in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R39 — Respect for enrolled subjects includes protecting confidentiality, recognizing right to withdraw, and informing participants of findings.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as stated in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 4 - Ethical Principles in Clinical Research</span><div class="fq">R40 — Beneficence requires maximizing risks and minimizing benefits to subjects.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: False</b><p>Explanation from the book: False: the file states beneficence maximizes benefits and minimizes risks.</p></div></div>
+  </div>
+  <!-- GOOGLE FORMS ROUNDS -->
+  <div class="card" id="rounds-sec">
+    <h2>Google Forms Rounds</h2>
+    <p class="note">Two Google Forms rounds for this module — the Special Notes round and the earlier chapter round. Each Form opens in a new tab; enter your name and course number in the Form itself.</p>
+    <div class="rounds">
+      <a class="round" href="https://docs.google.com/forms/d/e/1FAIpQLSdcKlKj_4pswKdpwLl1tLhGMhCYqEucogliA1Gtl8rCFSjLSQ/viewform" target="_blank" rel="noopener">
+        <span class="round-tag">Special Notes round</span>
+        <span class="round-title">بحث 4 - Ethical Principles in Clinical Research (Special Notes)</span>
+        <span class="round-meta">21 questions • Google Form</span>
+      </a>
+      <a class="round" href="https://docs.google.com/forms/d/18yIGFOuAP8JrZnQA1ZrkfUE7cjSkB2Q1-WtY1uGpDsk/viewform" target="_blank" rel="noopener">
+        <span class="round-tag">Earlier chapter round</span>
+        <span class="round-title">بحث 4 - Ethical Principles in Clinical Research</span>
+        <span class="round-meta">40 questions • Google Form</span>
+      </a>
+    </div>
+  </div>
+
+  <footer>O.Nursing • Dr: Abdullah Shawky<br>Questions from the lecture content and the exam banks<br><b style="color:#1b3a5c;">Questions are exclusive to O.Nursing — no copying or sharing</b></footer>
+  <div id="print-note">Questions are exclusive to O.Nursing — no copying or sharing</div>
+</div>
+
+<script>
+/* Google Forms Rounds data (Phase 10): the OLD Form’s questions,
+   read-only. One group per Form round; cards follow the Special
+   AM_MCQ pattern (options on front, correct answer + the Form’s own
+   feedback on the back, src = round label). */
+const ROUNDS_DATA = {"module":4,"formId":"18yIGFOuAP8JrZnQA1ZrkfUE7cjSkB2Q1-WtY1uGpDsk","formTitle":"بحث 4 - Ethical Principles in Clinical Research","total":40,"groups":[{"label":"بحث 4 - Ethical Principles in Clinical Research","name":"بحث 4 - Ethical Principles in Clinical Research — 40 questions","trueCount":40,"cards":[{"id":"r4f-01","q":"Ethics, according to the file, are:","options":["Ways of understanding and examining the moral life, or right and wrong human conduct","Only ways of understanding right conduct, with no wrong","Only rules for hospitals","Only ways of examining medication"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file defines ethics as ways of understanding and examining moral life, or right and wrong human conduct.","explainWrong":"Explanation from the book: The file defines ethics as ways of understanding and examining moral life, or right and wrong human conduct.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-02","q":"Bioethics, according to the file, is:","options":["A way of understanding and examining the moral aspects of biomedical research and practice","A way of understanding only biomedical practice, with no research","A way of understanding only research, with no practice","Only a way of examining medication"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file defines bioethics as way of understanding and examining moral aspects of biomedical research and practice.","explainWrong":"Explanation from the book: The file defines bioethics as way of understanding and examining moral aspects of biomedical research and practice.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-03","q":"Patient-oriented research, according to the file, is research conducted:","options":["With human subjects (or on material of human origin such as tissues, specimens and cognitive phenomena) for which an investigator (or colleague) directly interacts with human subjects","Only with animals","Only in vitro with no human interaction","Only with tissues that cannot be linked to a living individual"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file defines patient-oriented research as research with human subjects or material of human origin where investigator directly interacts with human subjects.","explainWrong":"Explanation from the book: The file defines patient-oriented research as research with human subjects or material of human origin where investigator directly interacts with human subjects.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-04","q":"Excluded from the definition of patient-oriented research, according to the file, are:","options":["In vitro studies that utilize human tissues that cannot be linked to a living individual","Studies with human subjects","Studies on tissues of human origin with direct interaction","Clinical trials"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file excludes in vitro studies utilizing human tissues that cannot be linked to a living individual.","explainWrong":"Explanation from the book: The file excludes in vitro studies utilizing human tissues that cannot be linked to a living individual.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-05","q":"Patient-oriented research includes, according to the file:","options":["Mechanisms of human disease, therapeutic interventions, clinical trials, and development of new technologies","Only mechanisms of disease","Only clinical trials","Only new technologies"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists patient-oriented research includes: mechanisms of human disease, therapeutic interventions, clinical trials, development of new technologies.","explainWrong":"Explanation from the book: The file lists patient-oriented research includes: mechanisms of human disease, therapeutic interventions, clinical trials, development of new technologies.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-06","q":"Respect for persons, as an ethics principle, according to the file, requires that subjects participating in research should be:","options":["Fully aware of the nature of such research and assured that such participation is voluntary, with no pressure or threats","Unaware of the nature of research","Forced to participate with pressure","Threatened to participate"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states respect for persons: subjects fully aware of nature of research, participation voluntary, no pressure or threats.","explainWrong":"Explanation from the book: The file states respect for persons: subjects fully aware of nature of research, participation voluntary, no pressure or threats.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-07","q":"Beneficence, according to the file, requires researchers to:","options":["Maximize the potential benefits to the subjects and minimize the potential risks","Maximize risks and minimize benefits","Only maximize benefits, with no risk minimization","Only minimize risks, with no benefit maximization"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states beneficence: maximize potential benefits to subjects, minimize potential risks.","explainWrong":"Explanation from the book: The file states beneficence: maximize potential benefits to subjects, minimize potential risks.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-08","q":"Justice, as an ethics principle, according to the file, requires:","options":["Fair selection of subjects and a fair and equitable distribution of risks and benefits of research","Unfair selection of subjects","Unequal distribution of risks and benefits","Only fair selection, with no distribution"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states justice: fair selection of subjects, fair and equitable distribution of risks and benefits.","explainWrong":"Explanation from the book: The file states justice: fair selection of subjects, fair and equitable distribution of risks and benefits.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-09","q":"Ethical requirements in clinical research aim to, according to the file:","options":["Ensure that the rights and welfare of subjects are respected while they contribute to the generation of knowledge","Ignore rights and welfare of subjects","Only respect rights, with no welfare","Only generate knowledge, with no respect"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states ethical requirements aim to ensure rights and welfare of subjects respected while contributing to generation of knowledge.","explainWrong":"Explanation from the book: The file states ethical requirements aim to ensure rights and welfare of subjects respected while contributing to generation of knowledge.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-10","q":"What makes research ethical, according to the file, is:","options":["Fulfilling all 7 requirements, which is necessary and sufficient; these requirements are universal, although they must be adapted to health, economic, cultural, and technological conditions in which clinical research is conducted","Fulfilling only one requirement","Fulfilling requirements without adaptation to conditions","Only adapting to conditions, with no requirements"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states fulfilling all 7 requirements is necessary and sufficient, universal but adapted to health, economic, cultural, technological conditions.","explainWrong":"Explanation from the book: The file states fulfilling all 7 requirements is necessary and sufficient, universal but adapted to health, economic, cultural, technological conditions.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-11","q":"The 7 requirements that make clinical research ethical, according to the file, are:","options":["Valuable scientific question, valid scientific methodology, fair subject selection, favorable risk-benefit evaluation, independent review, informed consent, and respect for enrolled subjects","Only valuable question and valid methodology","Only informed consent and respect","Only independent review and fair selection"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists 7 requirements: valuable scientific question, valid scientific methodology, fair subject selection, favorable risk-benefit evaluation, independent review, informed consent, respect for enrolled subjects.","explainWrong":"Explanation from the book: The file lists 7 requirements: valuable scientific question, valid scientific methodology, fair subject selection, favorable risk-benefit evaluation, independent review, informed consent, respect for enrolled subjects.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-12","q":"A valuable scientific question, according to the file, is one that will generate:","options":["New knowledge or understanding about human health or illness, i.e. a socially, clinically, or scientifically useful question","Old knowledge only","Only socially useful knowledge, with no clinical or scientific","Only clinically useful knowledge, with no social or scientific"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states valuable question generates new knowledge or understanding about human health or illness, socially, clinically, or scientifically useful.","explainWrong":"Explanation from the book: The file states valuable question generates new knowledge or understanding about human health or illness, socially, clinically, or scientifically useful.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-13","q":"Valid scientific methodology, according to the file, means research designed in a methodologically rigorous manner that will yield:","options":["Valid, reliable, generalizable, and interpretable data, and that is feasible","Invalid, unreliable data only","Only valid data, with no reliability or generalizability","Only feasible data, with no validity"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states valid methodology: methodologically rigorous design yielding valid, reliable, generalizable, interpretable data, feasible.","explainWrong":"Explanation from the book: The file states valid methodology: methodologically rigorous design yielding valid, reliable, generalizable, interpretable data, feasible.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-14","q":"Fair subject selection, according to the file, includes:","options":["No exclusion without justification","Exclusion without justification","Only exclusion, with no justification","Only justification, with no selection"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists fair subject selection: no exclusion without justification.","explainWrong":"Explanation from the book: The file lists fair subject selection: no exclusion without justification.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-15","q":"Favorable risk-benefit ratio, according to the file, asks:","options":["Are risks to subjects necessary and minimized, and are risks justified by benefit to individual subjects and/or importance of knowledge to society","Are risks unnecessary and maximized","Are risks justified only by benefit to researchers","Are risks never considered"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states favorable risk-benefit: are risks necessary and minimized, justified by benefit to subjects and/or importance of knowledge to society.","explainWrong":"Explanation from the book: The file states favorable risk-benefit: are risks necessary and minimized, justified by benefit to subjects and/or importance of knowledge to society.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-16","q":"Compensation for participation in research, according to the file, is:","options":["Not considered to be a benefit, but rather compensation for research-related inconveniences","Considered a benefit","Considered a risk","Not considered compensation at all"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states compensation for participation is not considered a benefit, but compensation for research-related inconveniences.","explainWrong":"Explanation from the book: The file states compensation for participation is not considered a benefit, but compensation for research-related inconveniences.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-17","q":"Independent review, according to the file, allows evaluation of research for adherence to established ethical guidelines by:","options":["Individuals with varied expertise and no personal or business interest in the research","Individuals with personal interest in the research","Only individuals with one expertise","Only individuals with business interest"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states independent review by individuals with varied expertise and no personal or business interest.","explainWrong":"Explanation from the book: The file states independent review by individuals with varied expertise and no personal or business interest.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-18","q":"For most clinical research, independent review is carried out, according to the file, by:","options":["An Institutional Review Board (IRB) or research ethics committee (REC)","Only the researcher","Only the subjects","Only the sponsor"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states for most clinical research, independent review is carried out by IRB or research ethics committee.","explainWrong":"Explanation from the book: The file states for most clinical research, independent review is carried out by IRB or research ethics committee.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-19","q":"Informed consent, according to the file, means for all biomedical research involving human subjects, the investigator must:","options":["Obtain the informed consent of the prospective subject or authorized representative","Never obtain consent","Only obtain consent from the researcher","Only obtain consent after the research"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states investigator must obtain informed consent of prospective subject or authorized representative.","explainWrong":"Explanation from the book: The file states investigator must obtain informed consent of prospective subject or authorized representative.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-20","q":"Informed consent ensures, according to the file, that individuals have the opportunity to decide:","options":["Whether they want to participate in research or continue participation, and whether it is compatible with their goals, values and interests","Only whether to participate, with no continuation","Only whether it is compatible with goals, with no participation decision","Nothing about participation"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states informed consent ensures opportunity to decide whether to participate or continue, and whether compatible with goals, values, interests.","explainWrong":"Explanation from the book: The file states informed consent ensures opportunity to decide whether to participate or continue, and whether compatible with goals, values, interests.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-21","q":"Who can consent, according to the file, is:","options":["A competent adult, or the patient's legally authorized representative","Only a competent adult","Only a legally authorized representative","Any person, competent or not"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states who can consent: competent adult, or patient's legally authorized representative.","explainWrong":"Explanation from the book: The file states who can consent: competent adult, or patient's legally authorized representative.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-22","q":"Vulnerable subjects, according to the file, frequently are individuals who are:","options":["Unable to consent (e.g. unable to understand the research in question)","Always able to consent","Only children","Only prisoners"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states vulnerable subjects frequently are individuals unable to consent, e.g. unable to understand research.","explainWrong":"Explanation from the book: The file states vulnerable subjects frequently are individuals unable to consent, e.g. unable to understand research.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-23","q":"Vulnerable subjects mentioned in the file include:","options":["Comatose people, critically ill people, mentally retarded people, people with dementias or some psychiatric diseases, children, educationally or economically deprived people, prisoners, and seriously or terminally ill people","Only comatose people","Only children","Only prisoners"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists vulnerable subjects: comatose, critically ill, mentally retarded, dementias/psychiatric diseases, children, educationally/economically deprived, prisoners, seriously/terminally ill.","explainWrong":"Explanation from the book: The file lists vulnerable subjects: comatose, critically ill, mentally retarded, dementias/psychiatric diseases, children, educationally/economically deprived, prisoners, seriously/terminally ill.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-24","q":"Consent and children in research, according to the file:","options":["Children may be required to assent, but they cannot legally consent to participate in research","Children can legally consent","Children need neither assent nor consent","Children can consent but not assent"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states children may be required to assent, but cannot legally consent.","explainWrong":"Explanation from the book: The file states children may be required to assent, but cannot legally consent.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-25","q":"For a child to participate in research, according to the file, generally required is:","options":["Permission of both parents, and his or her legal guardian","Permission of only one parent","No permission at all","Permission of the child only"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states generally, permission of both parents and legal guardian is required for child participation.","explainWrong":"Explanation from the book: The file states generally, permission of both parents and legal guardian is required for child participation.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-26","q":"Respect for enrolled subjects, according to the file, requires continued respect for rights of participants throughout research, including:","options":["Protecting confidentiality, recognizing right to withdraw, and informing participants of findings","Only protecting confidentiality","Only recognizing right to withdraw","Only informing participants of findings"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists respect for enrolled subjects: protecting confidentiality, recognizing right to withdraw, informing participants of findings.","explainWrong":"Explanation from the book: The file lists respect for enrolled subjects: protecting confidentiality, recognizing right to withdraw, informing participants of findings.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-27","q":"Ethical requirements are universal, according to the file, although they must be adapted to:","options":["Health, economic, cultural, and technological conditions in which clinical research is conducted","Only health conditions","Only economic conditions","Only cultural conditions"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states requirements universal, adapted to health, economic, cultural, technological conditions.","explainWrong":"Explanation from the book: The file states requirements universal, adapted to health, economic, cultural, technological conditions.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-28","q":"Valid scientific methodology, according to the file, includes design, methods, and:","options":["Statistical power and methods, etc.","Only design","Only methods","Neither power nor methods"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states valid methodology includes design, methods, statistical power and methods, etc.","explainWrong":"Explanation from the book: The file states valid methodology includes design, methods, statistical power and methods, etc.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-29","q":"Ethics are ways of understanding and examining the moral life, or right and wrong human conduct.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as defined in the file.","explainWrong":"Explanation from the book: True, as defined in the file.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-30","q":"Bioethics is a way of understanding and examining the moral aspects of biomedical research and practice.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as defined in the file.","explainWrong":"Explanation from the book: True, as defined in the file.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-31","q":"Respect for persons requires subjects to be fully aware of the nature of research and assured participation is voluntary, with no pressure or threats.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as stated in the file.","explainWrong":"Explanation from the book: True, as stated in the file.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-32","q":"Beneficence requires maximizing potential benefits and minimizing potential risks to subjects.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as stated in the file.","explainWrong":"Explanation from the book: True, as stated in the file.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-33","q":"Justice requires fair selection of subjects and fair and equitable distribution of risks and benefits.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as stated in the file.","explainWrong":"Explanation from the book: True, as stated in the file.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-34","q":"Fulfilling all 7 requirements is necessary and sufficient to make clinical research ethical.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as stated in the file.","explainWrong":"Explanation from the book: True, as stated in the file.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-35","q":"Compensation for participation in research is not considered a benefit, but compensation for research-related inconveniences.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as stated in the file.","explainWrong":"Explanation from the book: True, as stated in the file.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-36","q":"Independent review is carried out for most clinical research by an Institutional Review Board or research ethics committee.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as stated in the file.","explainWrong":"Explanation from the book: True, as stated in the file.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-37","q":"Who can consent is a competent adult, or the patient's legally authorized representative.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as stated in the file.","explainWrong":"Explanation from the book: True, as stated in the file.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-38","q":"Children may be required to assent, but they cannot legally consent to participate in research.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as stated in the file.","explainWrong":"Explanation from the book: True, as stated in the file.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-39","q":"Respect for enrolled subjects includes protecting confidentiality, recognizing right to withdraw, and informing participants of findings.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as stated in the file.","explainWrong":"Explanation from the book: True, as stated in the file.","src":"بحث 4 - Ethical Principles in Clinical Research"},{"id":"r4f-40","q":"Beneficence requires maximizing risks and minimizing benefits to subjects.","options":["True","False"],"correct":1,"corrects":[1],"explain":"Explanation from the book: False: the file states beneficence maximizes benefits and minimizes risks.","explainWrong":"Explanation from the book: False: the file states beneficence maximizes benefits and minimizes risks.","src":"بحث 4 - Ethical Principles in Clinical Research"}]}]};
+(function(){
+  var btns=document.querySelectorAll("#rounds-filter .lvl");
+  var cards=document.querySelectorAll(".rounds-card");
+  var count=document.getElementById("rounds-count");
+  function apply(g){
+    var shown=0;
+    cards.forEach(function(c){ var s=(g==="all"||c.dataset.group===g); c.style.display=s?"":"none"; if(s) shown++; });
+    if(count) count.textContent="Showing "+shown+" of "+ROUNDS_DATA.total+" cards";
+    btns.forEach(function(b){ b.classList.toggle("on", b.dataset.group===g); });
+  }
+  btns.forEach(function(b){ b.addEventListener("click", function(){ apply(b.dataset.group); }); });
+  apply("all");
+})();
+</script>
+
+<script>
+/* O.Nursing — Research Module 4 scored section (19 questions).
+   Same wording and same keys as the Module 4 PDF (Q1–Q19).
+   IDs are the PDF question numbers. Order: easy → medium → hard. */
+const QUESTIONS = [
+{id:1, level:"easy", type:"mcq", q:"Ethics, according to the chapter, are:",
+ options:["a. Only ways of understanding right conduct, with no wrong","b. Ways of understanding and examining the moral life, or right and wrong human conduct","c. Only rules for hospitals","d. Only ways of examining medication"],
+ correct:1, hint:"The definition starts with “ways of understanding and examining”.",
+ explain:"Ethics are <b>ways of understanding and examining the moral life, or right and wrong human conduct</b> (Notes §1)."},
+{id:2, level:"easy", type:"mcq", q:"Bioethics, according to the chapter, is:",
+ options:["a. A way of understanding and examining the moral aspects of biomedical research and Practice","b. A way of understanding only biomedical practice, with no research","c. A way of understanding only research, with no practice","d. Only a way of examining medication"],
+ correct:0, hint:"Bioethics is about the moral aspects of biomedical research and Practice.",
+ explain:"Bioethics is <b>a way of understanding and examining the moral aspects of biomedical research and Practice</b> (Notes §1)."},
+{id:3, level:"easy", type:"mcq", q:"Patient-oriented research, according to the chapter, is research conducted:",
+ options:["a. Only with animals","b. Only in vitro with no human interaction","c. With human subjects (or on material of human origin such as tissues, specimens and cognitive phenomena) for which an investigator (or colleague) directly interacts with human subjects","d. Only with tissues that cannot be linked to a living individual"],
+ correct:2, hint:"Direct interaction with human subjects is the core of the definition.",
+ explain:"Patient-oriented research is <b>research conducted with human subjects (or on material of human origin such as tissues, specimens and cognitive phenomena) for which an investigator (or colleague) directly interacts with human subjects</b> (Notes §2)."},
+{id:6, level:"easy", type:"mcq", q:"Respect for persons, as an ethics principle, requires that subjects participating in research should be:",
+ options:["a. Unaware of the nature of research","b. Forced to participate with pressure","c. Threatened to participate","d. Fully aware of the nature of such research and assured that such participation is voluntary, with no pressure or threats"],
+ correct:3, hint:"Fully aware + voluntary + no pressure or threats.",
+ explain:"Respect for Persons requires subjects to be <b>fully aware of the nature of such research and assured that such participation is voluntary, with no pressure or threats</b> (Notes §3)."},
+{id:7, level:"easy", type:"mcq", q:"Beneficence, as an ethics principle, requires researchers to:",
+ options:["a. Maximize the potential risks to the subjects and minimize the potential benefits","b. Only maximize benefits, with no risk minimization","c. Only minimize risks, with no benefit maximization","d. Maximize the potential benefits to the subjects and minimize the potential risks"],
+ correct:3, hint:"Maximize one thing, minimize the other — which way round?",
+ explain:"Beneficence requires researchers to <b>maximize the potential benefits to the subjects and minimize the potential risks</b> (Notes §3). The reversed wording is the exam trap."},
+{id:15, level:"easy", type:"tf", q:"Clinical Research is a Patient-oriented research.",
+ correct:true, hint:"The chapter uses the two names for the same research.",
+ explain:"TRUE — Clinical Research is a Patient-oriented research (Notes §2). A bank key that marks this False is a bank error; the book wins."},
+{id:16, level:"easy", type:"tf", q:"Patient-oriented research is Research conducted with in vitro studies that utilize human tissues that cannot be linked to a living individual.",
+ correct:false, hint:"What does the book say is EXCLUDED from the definition?",
+ explain:"FALSE — in vitro studies that utilize human tissues that cannot be linked to a living individual are <b>EXCLUDED</b> from patient-oriented research (Notes §2). A bank key that marks this True is a bank error; the book wins."},
+{id:4, level:"med", type:"mcq", q:"Excluded from the definition of patient-oriented research, according to the chapter, are:",
+ options:["a. Studies with human subjects","b. Studies on tissues of human origin with direct interaction","c. Clinical trials","d. In vitro studies that utilize human tissues that cannot be linked to a living individual"],
+ correct:3, hint:"One of the four options is the book’s exclusion.",
+ explain:"<b>In vitro studies that utilize human tissues that cannot be linked to a living individual</b> are excluded from the definition of patient-oriented research (Notes §2)."},
+{id:5, level:"med", type:"mcq", q:"Patient-oriented research includes, according to the chapter:",
+ options:["a. Only mechanisms of human disease","b. Only clinical trials","c. Only development of new technologies","d. Mechanisms of human disease, therapeutic interventions, clinical trials, and development of new technologies"],
+ correct:3, hint:"The book lists four inclusions — all of them together.",
+ explain:"Patient-oriented research includes <b>mechanisms of human disease, therapeutic interventions, clinical trials, and development of new technologies</b> (Notes §2)."},
+{id:8, level:"med", type:"mcq", q:"Justice, as an ethics principle, requires:",
+ options:["a. Unfair selection of subjects","b. Unequal distribution of risks and benefits","c. Only fair selection, with no distribution","d. Fair selection of subjects and a fair and equitable distribution of risks and benefits of research"],
+ correct:3, hint:"Fair selection + fair and equitable distribution.",
+ explain:"Justice requires <b>fair selection of subjects and a fair and equitable distribution of risks and benefits of research</b> (Notes §3)."},
+{id:9, level:"med", type:"mcq", q:"Ethical requirements in clinical research aim to:",
+ options:["a. Ignore the rights and welfare of subjects","b. Only respect rights, with no welfare","c. Only generate knowledge, with no respect","d. Ensure that the rights and welfare of subjects are respected while they contribute to the generation of knowledge"],
+ correct:3, hint:"Rights and welfare of subjects while they contribute to knowledge.",
+ explain:"Ethical requirements aim to <b>ensure that the rights and welfare of subjects are respected while they contribute to the generation of knowledge</b> (Notes §4)."},
+{id:10, level:"med", type:"mcq", q:"What makes research ethical, according to the chapter, is:",
+ options:["a. Fulfilling only one requirement","b. Fulfilling requirements without adaptation to conditions","c. Only adapting to conditions, with no requirements","d. Fulfilling all 7 requirements, which is necessary and sufficient; these requirements are universal, although they must be adapted to health, economic, cultural, and technological conditions in which clinical research is conducted"],
+ correct:3, hint:"Necessary AND sufficient — and universal, with adaptation.",
+ explain:"Fulfilling <b>all 7 requirements is necessary and sufficient</b> to make clinical research ethical; the requirements are universal, although they must be adapted to the health, economic, cultural, and technological conditions (Notes §4)."},
+{id:14, level:"med", type:"mcq", q:"For most clinical research, independent review is carried out, according to the chapter, by:",
+ options:["a. Only the researcher","b. Only the subjects","c. Only the sponsor","d. An Institutional Review Board (IRB) or research ethics committee (REC)"],
+ correct:3, hint:"For most clinical research, the review body has two names.",
+ explain:"For most clinical research, independent review is carried out by <b>an Institutional Review Board (IRB) or research ethics committee (REC)</b> (Notes §5)."},
+{id:17, level:"med", type:"tf", q:"Compensation for participation in research is considered to be a benefit.",
+ correct:false, hint:"Is compensation a benefit — or compensation for inconveniences?",
+ explain:"FALSE — compensation for participation in research is <b>not considered to be a benefit</b> but, rather, compensation for research-related inconveniences (Notes §5). A bank key that marks this True is a bank error; the book wins."},
+{id:11, level:"hard", type:"mcq", q:"A valuable scientific question, according to the chapter, is one that will generate:",
+ options:["a. Old knowledge only","b. Only socially useful knowledge, with no clinical or scientific","c. Only clinically useful knowledge, with no social or scientific","d. New knowledge or understanding about human health or illness, i.e. a socially, clinically, or scientifically useful question"],
+ correct:3, hint:"New knowledge about human health or illness — socially, clinically, or scientifically useful.",
+ explain:"A valuable scientific question will generate <b>new knowledge or understanding about human health or illness, i.e. a socially, clinically, or scientifically useful question</b> (Notes §5)."},
+{id:12, level:"hard", type:"mcq", q:"Valid scientific methodology, according to the chapter, means research designed in a methodologically rigorous manner that will yield:",
+ options:["a. Invalid, unreliable data only","b. Only valid data, with no reliability or generalizability","c. Only feasible data, with no validity","d. Valid, reliable, generalizable, and interpretable data, and that is feasible"],
+ correct:3, hint:"Four qualities of the data, plus feasibility.",
+ explain:"Valid scientific methodology yields <b>valid, reliable, generalizable, and interpretable data, and that is feasible</b> (Notes §5)."},
+{id:13, level:"hard", type:"mcq", q:"Fair subject selection, according to the chapter, includes:",
+ options:["a. No exclusion without justification","b. Informed consent","c. Respect for enrolled subjects","d. All of them"],
+ correct:3, hint:"Three items sit under fair subject selection.",
+ explain:"Fair subject selection: <b>No exclusion without justification; Informed consent; Respect for enrolled subjects</b> — all three (Notes §5)."},
+{id:18, level:"hard", type:"tf", q:"Fulfilling some of the 7 ethical requirements is sufficient to make clinical research ethical.",
+ correct:false, hint:"All 7 — or is “some” enough?",
+ explain:"FALSE — fulfilling <b>all 7</b> requirements is necessary and sufficient; “some” is not enough (Notes §4)."},
+{id:19, level:"hard", type:"tf", q:"Children can legally consent to participate in research.",
+ correct:false, hint:"Assent is not consent.",
+ explain:"FALSE — children may be required to <b>“assent,”</b> but they cannot legally <b>“consent”</b> to participate in research (Notes §6)."}
+];
+</script>
+
+<script>
+/* ---- Server timer + Sheet (PLACEHOLDER — to be created) ----
+   TIMER_WEB_APP_URL: Apps Script web-app URL for the Research Module 4 timer.
+   Currently empty: no Apps Script project and no response Sheet exist yet for
+   this module, so NO Sheet ID is invented here. Until it is set, attempts are
+   recorded locally only (localStorage) and the results card says so plainly.
+   Expected server contract (same as the maternity timer v2): POST
+   {action:'start'|'progress'|'submit', name, courseNumber, mode, durationMin,
+   startedAt, answers, score, total} -> {ok, ...}. First start wins server-side. */
+const TIMER_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbwKuQuic7Y0GZG4OKnGPDFOaoetNKqZF-dooIQ-mqDKJOKaiJom2Tgkbu_TPaYMWgC5/exec";
+const TOTAL = 19;
+const LVL = {easy:"Easy", med:"Medium", hard:"Hard"};
+const LVLCLS = {easy:"easy", med:"med", hard:"hard"};
+const KEY = "onursing_res_m4_timed_v2";
+let selectedLvl = "all";
+let mode = "timed";
+let durationMin = 30;
+let queue = [], idx = 0, score = 0, answered = 0, results = [];
+let locked = false;
+let session = null; /* {name, courseNumber, mode, durationMin, startedAt} */
+let timerInt = null, deadlineMs = null, timeUp = false;
+
+function $(id){ return document.getElementById(id); }
+function loadProg(){ try{ return JSON.parse(localStorage.getItem(KEY)) || {}; }catch(e){ return {}; } }
+function saveProg(p){ try{ localStorage.setItem(KEY, JSON.stringify(p)); }catch(e){} }
+function fmtDur(m){ return m >= 60 ? (m % 60 ? (Math.floor(m/60) + " h " + (m % 60) + " min") : (m/60) + " h") : m + " min"; }
+function fmtClock(ms){
+  if(ms < 0) ms = 0;
+  const s = Math.floor(ms/1000);
+  const h = Math.floor(s/3600), m = Math.floor((s%3600)/60), ss = s%60;
+  return (h? h+":" : "") + String(m).padStart(2,"0") + ":" + String(ss).padStart(2,"0");
+}
+function postJSON(payload){
+  if(!TIMER_WEB_APP_URL) return Promise.resolve({ok:false, local:true});
+  try{
+    return fetch(TIMER_WEB_APP_URL, {method:"POST", headers:{"Content-Type":"text/plain"}, body:JSON.stringify(payload)})
+      .then(r => r.json()).catch(() => ({ok:false}));
+  }catch(e){ return Promise.resolve({ok:false}); }
+}
+function refreshHome(){
+  const p = loadProg();
+  const done = p.done || {}, correct = p.correct || {};
+  const n = Object.keys(done).length;
+  const c = Object.keys(correct).length;
+  $("home-stats").textContent = (n ? ("Your progress: answered " + n + " of 19 — correct: " + c + (p.best!=null ? (" • Best score: " + p.best + "%") : "")) : "Start with Easy and work up — every question has a hint and an explanation.") + " • Google Forms Rounds: 40 flashcards.";
+  $("btn-resume").classList.toggle("hidden", !n || n>=19);
+}
+document.querySelectorAll("#levels .lvl").forEach(b=>{
+  b.addEventListener("click", ()=>{
+    document.querySelectorAll("#levels .lvl").forEach(x=>x.classList.remove("on"));
+    b.classList.add("on"); selectedLvl = b.dataset.lvl;
+  });
+});
+document.querySelectorAll(".mode-btn").forEach(b=>{
+  b.addEventListener("click", ()=>{
+    document.querySelectorAll(".mode-btn").forEach(x=>x.classList.remove("on"));
+    b.classList.add("on"); mode = b.dataset.mode;
+    $("dur-block").style.display = mode === "timed" ? "" : "none";
+  });
+});
+$("dur-slider").addEventListener("input", ()=>{
+  durationMin = parseInt($("dur-slider").value, 10);
+  $("dur-val").textContent = fmtDur(durationMin);
+  $("dur-custom").value = "";
+});
+$("dur-custom").addEventListener("input", ()=>{
+  const v = parseInt($("dur-custom").value, 10);
+  if(v >= 5 && v <= 300){ durationMin = v; $("dur-val").textContent = fmtDur(v) + " (custom)"; }
+});
+$("btn-start").addEventListener("click", ()=>startQuiz(false));
+$("btn-resume").addEventListener("click", ()=>startQuiz(true));
+
+function readName(){ return $("reg-name").value.trim(); }
+function readCourseNumber(){ return $("reg-num").value.trim(); }
+
+function buildQueue(resume){
+  let pool = QUESTIONS.filter(q => selectedLvl==="all" || q.level===selectedLvl);
+  if(resume){
+    const p = loadProg(); const done = p.done || {};
+    pool = pool.filter(q => !done[q.id]);
+    if(!pool.length){ pool = QUESTIONS.filter(q => selectedLvl==="all" || q.level===selectedLvl); }
+  }
+  return pool.slice();
+}
+function startQuiz(resume){
+  const name = readName(), courseNumber = readCourseNumber();
+  if(!name || !courseNumber){
+    $("reg-err").textContent = "Please enter your name and course number first — both are required.";
+    if(!name) $("reg-name").focus(); else $("reg-num").focus();
+    return;
+  }
+  $("reg-err").textContent = "";
+  queue = buildQueue(resume); idx = 0; score = 0; answered = 0; results = []; timeUp = false;
+  session = {name:name, courseNumber:courseNumber, mode:mode, durationMin:mode==="timed" ? durationMin : 0, startedAt:new Date().toISOString()};
+  $("home").classList.add("hidden"); $("results").classList.add("hidden"); $("quiz").classList.remove("hidden");
+  postJSON({action:"start", name:name, courseNumber:courseNumber, mode:session.mode, durationMin:session.durationMin});
+  if(session.mode === "timed"){
+    deadlineMs = Date.now() + session.durationMin*60000;
+    $("q-timer").textContent = "⏱ " + fmtClock(deadlineMs - Date.now());
+    clearInterval(timerInt);
+    timerInt = setInterval(()=>{
+      const rem = deadlineMs - Date.now();
+      $("q-timer").textContent = "⏱ " + fmtClock(rem);
+      $("q-timer").classList.toggle("low", rem < 5*60000);
+      if(rem <= 0){ clearInterval(timerInt); timeUp = true; showResults(true); }
+    }, 1000);
+  } else {
+    $("q-timer").textContent = "⏱ Untimed";
+  }
+  renderQ();
+}
+function cur(){ return queue[idx]; }
+function renderQ(){
+  const q = cur(); locked = false;
+  $("prog-fill").style.width = (idx/queue.length*100) + "%";
+  $("q-count").textContent = "Question " + (idx+1) + " of " + queue.length + "  •  Q" + q.id;
+  $("q-badge").innerHTML = '<span class="badge '+LVLCLS[q.level]+'">'+LVL[q.level]+'</span>';
+  $("q-score").textContent = "Correct: " + score + " / " + answered;
+  $("q-stem").textContent = q.q;
+  $("q-hint").classList.remove("show"); $("q-hint").textContent = q.hint || "";
+  $("btn-hint").style.display = q.hint ? "" : "none";
+  const ex = $("q-explain"); ex.classList.remove("show","ok","no"); ex.innerHTML = "";
+  $("btn-next").classList.add("hidden"); $("btn-finish").classList.add("hidden");
+  const body = $("q-body"); body.innerHTML = "";
+  if(q.type === "mcq"){
+    const box = document.createElement("div"); box.className = "opts";
+    q.options.forEach((op,i)=>{
+      const b = document.createElement("button"); b.className = "opt"; b.textContent = op;
+      b.addEventListener("click", ()=>answerMcq(i, b)); box.appendChild(b);
+    });
+    body.appendChild(box);
+  } else if(q.type === "tf"){
+    const box = document.createElement("div"); box.className = "tf";
+    [["True", true], ["False", false]].forEach(([label, val])=>{
+      const b = document.createElement("button"); b.className = "opt"; b.textContent = label;
+      b.addEventListener("click", ()=>answerTf(val, b)); box.appendChild(b);
+    });
+    body.appendChild(box);
+  }
+}
+$("btn-hint").addEventListener("click", ()=>{ $("q-hint").classList.toggle("show"); });
+function markProgress(id, ok){
+  const p = loadProg(); p.done = p.done || {}; p.correct = p.correct || {};
+  p.done[id] = true; if(ok) p.correct[id] = true; saveProg(p);
+}
+function finishAnswer(ok){
+  answered++; if(ok) score++;
+  markProgress(cur().id, ok);
+  results.push({id:cur().id, ok:ok});
+  $("q-score").textContent = "Correct: " + score + " / " + answered;
+  showNav();
+}
+function showNav(){
+  if(idx < queue.length-1){ $("btn-next").classList.remove("hidden"); }
+  else { $("btn-finish").classList.remove("hidden"); }
+}
+function answerMcq(i, btn){
+  if(locked || timeUp) return; locked = true;
+  const q = cur(); const ok = (i === q.correct);
+  document.querySelectorAll("#q-body .opt").forEach((el, j)=>{
+    el.disabled = true;
+    if(j === q.correct) el.classList.add("correct");
+    if(j === i && !ok) el.classList.add("wrong");
+  });
+  const ex = $("q-explain");
+  ex.innerHTML = (ok ? "<b>✓ Correct.</b> " : "<b>✗ Wrong.</b> Correct answer: <b>" + q.options[q.correct] + "</b><br>") + q.explain;
+  ex.classList.add("show", ok ? "ok" : "no");
+  finishAnswer(ok);
+}
+function answerTf(val, btn){
+  if(locked || timeUp) return; locked = true;
+  const q = cur(); const ok = (val === q.correct);
+  document.querySelectorAll("#q-body .opt").forEach(el=>{
+    el.disabled = true;
+    const v = el.textContent === "True";
+    if(v === q.correct) el.classList.add("correct");
+    if(el === btn && !ok) el.classList.add("wrong");
+  });
+  const ex = $("q-explain");
+  ex.innerHTML = (ok ? "<b>✓ Correct.</b> " : "<b>✗ Wrong.</b> Correct answer: <b>" + (q.correct ? "True" : "False") + "</b><br>") + q.explain;
+  ex.classList.add("show", ok ? "ok" : "no");
+  finishAnswer(ok);
+}
+$("btn-next").addEventListener("click", ()=>{ idx++; renderQ(); });
+$("btn-finish").addEventListener("click", ()=>showResults(false));
+function showResults(timedOut){
+  clearInterval(timerInt);
+  $("quiz").classList.add("hidden"); $("results").classList.remove("hidden");
+  const total = results.length || 1;
+  const pct = Math.round(score/total*100);
+  $("res-pct").textContent = pct + "%";
+  const ring = $("ring-fg");
+  ring.style.strokeDashoffset = 408 - (408*pct/100);
+  const p = loadProg(); if(p.best==null || pct > p.best){ p.best = pct; saveProg(p); }
+  let msg = pct>=90 ? "Excellent! This module is yours." : pct>=70 ? "Very good — review the mistakes and you will be excellent." : pct>=50 ? "A good start — review the explanations and try again." : "Needs review — go back to the notes and try again.";
+  $("res-line").innerHTML = "You answered <b>" + score + "</b> of <b>" + total + "</b> correctly<br>" + msg + (timedOut ? "<br><b>Time is up — the attempt was submitted automatically.</b>" : "");
+  const elapsed = session ? Math.round((Date.now() - new Date(session.startedAt).getTime())/1000) : 0;
+  const serverNote = TIMER_WEB_APP_URL ? "Attempt sent to the server Sheet." : "Attempt saved on this device only — server Sheet not connected yet.";
+  $("res-meta").textContent = (session ? (session.name + " • Course no. " + session.courseNumber + " • " + (session.mode === "timed" ? "Timed " + fmtDur(session.durationMin) : "Untimed") + " • " + elapsed + " sec") : "") + " — " + serverNote;
+  if(session){
+    postJSON({action:"submit", name:session.name, courseNumber:session.courseNumber, startedAt:session.startedAt, mode:session.mode, durationMin:session.durationMin, score:score, total:total, status:timedOut ? "late/time-up" : "done", answers:results});
+  }
+  let rows = "<tr><th>Level</th><th>Correct</th><th>Of</th></tr>";
+  const agg = {easy:{t:0,c:0}, med:{t:0,c:0}, hard:{t:0,c:0}};
+  results.forEach(r=>{ const q = QUESTIONS.find(x=>x.id===r.id); if(!q) return; agg[q.level].t++; if(r.ok) agg[q.level].c++; });
+  ["easy","med","hard"].forEach(l=>{ if(agg[l].t) rows += "<tr><td>"+LVL[l]+"</td><td>"+agg[l].c+"</td><td>"+agg[l].t+"</td></tr>"; });
+  $("res-table").innerHTML = rows;
+}
+$("btn-retry").addEventListener("click", ()=>startQuiz(false));
+$("btn-home").addEventListener("click", ()=>{
+  $("results").classList.add("hidden"); $("home").classList.remove("hidden"); refreshHome();
+});
+/* Flashcard + Special reveal toggles */
+document.querySelectorAll(".flash .fbtn").forEach(b=>{
+  b.dataset.label = b.textContent;
+  b.addEventListener("click", ()=>{
+    const rev = b.parentElement.querySelector(".frev");
+    rev.classList.toggle("show");
+    b.textContent = rev.classList.contains("show") ? "Hide" : b.dataset.label;
+  });
+});
+refreshHome();
+</script>
+
+<script>
+/* O.Nursing — QR-only protection: block copying, right-click, printing.
+   Attached at top level (not inside the Start handler). */
+document.addEventListener("contextmenu", function(e){ e.preventDefault(); });
+document.addEventListener("copy", function(e){ e.preventDefault(); });
+document.addEventListener("cut", function(e){ e.preventDefault(); });
+document.addEventListener("dragstart", function(e){ e.preventDefault(); });
+document.addEventListener("keydown", function(e){
+  if((e.ctrlKey || e.metaKey) && ["c","x","u","s","p","a"].indexOf(e.key.toLowerCase()) !== -1){ e.preventDefault(); }
+});
+</script>
+</body>
+</html>
